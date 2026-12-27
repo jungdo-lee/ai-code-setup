@@ -7,10 +7,11 @@ This is the setup I use every day for backend work. I split it into four parts: 
 ```mermaid
 flowchart LR
   subgraph H[Harness: hooks, sandbox and tools apply to every step]
+    direction LR
     C[1. Context<br/>rules, vault summary, memory] --> W[2. Work and check<br/>edit, test, fix]
-    W --> R[3. Record<br/>decisions and lessons go to the vault]
-    R -->|Loop: the next session reads past lessons| C
-    G[Graphs<br/>knowledge graph: find what a change affects<br/>execution graph: order and gates for several agents] --> W
+    W --> R[3. Record<br/>decisions and lessons]
+    R -.->|next session reads past lessons| C
+    G[Graphs<br/>code graph, workflow gates] --> W
   end
 ```
 
