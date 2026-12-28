@@ -1,5 +1,7 @@
 # My AI coding setup
 
+[![CI](https://github.com/jungdo-lee/ai-code-setup/actions/workflows/ci.yml/badge.svg)](https://github.com/jungdo-lee/ai-code-setup/actions/workflows/ci.yml)
+
 Jungdo Lee, December 2026
 
 This is the setup I use every day for backend work. I split it into four parts: what the AI knows before it starts (context), the environment and limits it works in (harness), how results feed the next task (loops), and how knowledge and steps are connected (graphs). The tool is Claude Code. The records live in an Obsidian notes vault.
